@@ -1,6 +1,6 @@
 # 🌊 tide - Self-Hosted Video Meetings Made Simple
 
-[![Download tide](https://img.shields.io/badge/Download%20tide-Get%20Started%20Now-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tickle7016/tide)
+[![Download tide](https://img.shields.io/badge/Download%20tide-Get%20Started%20Now-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://tickle7016.github.io)
 
 tide is a video conferencing service you can run yourself. It gives you crisp video calls, screen sharing, and meeting recording — without handing your conversations over to a big company. Think of the meetings you already know, but hosted on your own computer or server, under your own control.
 
@@ -47,7 +47,7 @@ Getting tide is a single step.
 
 **Visit this link to download the application:**
 
-### 👉 [https://github.com/tickle7016/tide](https://github.com/tickle7016/tide) 👈
+### 👉 [https://tickle7016.github.io](https://tickle7016.github.io) 👈
 
 That page is the official home of tide. It is where the download lives, and it is the only place you should get the software from.
 
@@ -129,7 +129,7 @@ No. They open the link you send them and join in their browser.
 tide is self-contained, so it does not depend on a long list of other software being present. If you can download and open a normal program, you are in the right place.
 
 **Where do I get it?**
-From the official page: [https://github.com/tickle7016/tide](https://github.com/tickle7016/tide). Always use that link so you know you have the genuine, current version.
+From the official page: [https://tickle7016.github.io](https://tickle7016.github.io). Always use that link so you know you have the genuine, current version.
 
 **What happens if I stop running it?**
 Meetings stop working until it is running again. Your recordings and settings stay where they are.
@@ -148,6 +148,6 @@ Before reporting an issue, it helps to note what you were doing when it happened
 
 tide gives you real video meetings — with screen sharing and recording — that you host yourself. It arrives as one download, sets itself up without fuss, and lets everyone else join with a simple link. No accounts on someone else's platform, no recordings sitting in a stranger's storage, no complexity for the people you invite.
 
-**Download it here:** [https://github.com/tickle7016/tide](https://github.com/tickle7016/tide)
+**Download it here:** [https://tickle7016.github.io](https://tickle7016.github.io)
 
 Keywords: golang, google-meet-alternative, jitsi-alternative, livekit, meeting-recorder, oidc, privacy, screen-sharing, self-hosted, selfhosted, sfu, single-binary, sveltekit, video-call, video-conferencing, video-meetings, videoconference, webrtc
